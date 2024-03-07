@@ -30,7 +30,7 @@ And according to the code and hardware observation these are the pins by use:
 |  35  | Button 2            |                                            |
 
 
-Some people would like to add modules to the device suh as displays or sensors, but if you see the table above, almost every GPIO is in use.
+Some people would like to add modules to the device such as displays or sensors, but if you see the table above, almost every GPIO is in use.
 
 ## Modifications
 |⚠️ **Warning** ⚠️|
