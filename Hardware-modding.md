@@ -1,3 +1,8 @@
+The SoC used by the evcrf-v2 is this:
+
+![esp32-pico-d4-pinout](https://github.com/iordic/EvilCrowRF-V2/assets/18122773/ac960ecf-d313-4946-b4c6-c7e894e8cd23)
+
+And according to the code and hardware observation:
 
 | GPIO | Use                 | Description                                | 
 |:----:|:--------------------|:-------------------------------------------|
