@@ -1,4 +1,4 @@
-¡Welcome to ecrfv2 wiki!
+Welcome to ecrfv2 wiki!
 
 First of all, this wiki is an unofficial one made by [iordic](https://github.com/iordic).
 My objective here is to describe all I know about this device and help another people to solve their doubts and possible device problems.
