@@ -33,9 +33,11 @@ And according to the code and hardware observation these are the pins by use:
 Some people would like to add modules to the device such as displays or sensors, but if you see the table above, almost every GPIO is in use.
 
 ## Modifications
-|⚠️ **Warning** ⚠️|
+|⚠️ **Warning** (NOT TESTED) ⚠️|
 |:---|
 |**All of these modifications require (ninja) soldering skills.** Removing components might require a hot-air station and a lot of care.|
+
+
 
 ### 1. Add another HSPI module
 
