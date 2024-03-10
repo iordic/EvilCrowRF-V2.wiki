@@ -41,14 +41,13 @@ Some people would like to add modules to the device such as displays or sensors,
 
 ### 1. Add another HSPI module
 
-You can use **GPIO 21** to act as Chip Select with HSPI (used by other modules). There are displays that
-use SPI instead of I2C and could be a good choice.
+You can use **GPIO 21** to act as Chip Select with HSPI (used by other modules).
 
 Soldering to GPIO 21 could be a bit complicated:
 
 ![imagen](https://github.com/iordic/EvilCrowRF-V2/assets/18122773/3782b7b5-6434-4682-adab-c55b2da0a76f)
 
-Then, you'll have to solder wires to HSPI pins. You can use the CC11O1 pads to make it easier. Here you have a guide:
+Then, you'll have to solder wires to HSPI pins. You can use the CC1101 pads to make it easier. Here you have a guide:
 
 ![imagen](https://github.com/iordic/EvilCrowRF-V2/assets/18122773/32379f54-0ac5-4462-bef5-0fe4fe867a61)
 
